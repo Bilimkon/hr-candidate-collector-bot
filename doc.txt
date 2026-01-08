@@ -1,0 +1,42 @@
+I need hr telegram bot with sqlite databse and bun.js and telegraf library. The bot should have the following features:
+we need to use react based mini app when user start the bot and the mini app should have the following features:
+1. User Registration: A form to collect user details such as name, email, phone number, age, sex
+and step bu step mini app should guide user to fill the form.
+
+1. Babywheels dokimizda qaysi lavozimda ishlamoqchisiz
+  Sotuv menejeri
+  Smm mutahasisi
+  Kassa
+  Operator
+  Volontyor
+  Marketolog
+
+1. Ism sharifingizni yozing
+2. Telefon raqamingizni yozin
+3. Doimiy yashash manzilingizni yozin 
+4. O’z tug’ilgan kuningizni 01.01.2000 formatda yozn
+5. Malumotingiz(o’rta,o’rta maxsus,oliy)
+6. Oldin qaysi korxonalarda va qaysi lavozimda ishlagansiz
+7. Oila qurganmisz?
+8. Bita ovozli habar bilan oilangiz haqida otangiz onangiz farzandlaringiz,yoshlari ish joylari haqida toliq malumot bering
+9. Rus tilini qay darajada bilasiz
+10.ingliz tilini qay darajada bilasiz
+11. Dumalo vide orqali ozizni qiziqishlariz kuchli tomonlariz va kuchsiz tomonlariz haqida malumot bern 1 daqiqa ichida
+12. Oxirgi ish joyingizdan siz haqingizda surshtirishimizga rozimisiz
+13. Oxirgi ish joyingizdan kim sizga tavsya hati bera oladi. 
+Ismi ,ishlash joyi,lavozimi,telefon raqamini yozing
+14. Bizning dokonda qacha muddat ishlamoqchisiz
+15. Dokonda ishdan keyin ham qolib ishlash kerak bolib qolsa ishlaysizmi
+16. Sog’lig’ingizda muammo yoqmi
+17. Nima uchun ayrim odamlar ishga kech kelishadi
+18. Nima uchun ayrim insonlar o’g’irlik qilishadi
+19. Nima uchun ayrim ishchilar yaxwi ishlashadi ayrimlari yomon? Bunga sabab nima
+20. Oldingi ishxonangizda qacha maoshga ishlagansiz
+21. Bizning ishhonamizda qancha maoshga ishlamoqchisiz
+22. Qanday kurslarda o’qigansiz
+
+
+Malumotlaringiz qabul qilindi. Tez orada habarini beramiz
+
+
+after all the data is collected it should be stored in sqlite database using bun.js and telegraf library. The bot should also have an admin panel where admin can view the list of registered users and their details. The admin panel should be protected with a password. Please provide the complete code for this bot.Creating a complete HR Telegram bot with the specified features using Bun.js, Telegraf, SQLite, and a React-based mini app is a complex task that involves multiple components. Below is a simplified version of how you might structure the code for such a bot. Note that this is a high-level overview and may require further refinement and testing.
