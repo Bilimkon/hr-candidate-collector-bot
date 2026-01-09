@@ -1,7 +1,14 @@
 import { Database } from "bun:sqlite";
 import { join } from "path";
+import { mkdirSync, existsSync } from "fs";
 
-const db = new Database(join(import.meta.dir, "../data/candidates.db"));
+// Ensure data directory exists
+const dataDir = join(process.cwd(), "data");
+if (!existsSync(dataDir)) {
+  mkdirSync(dataDir, { recursive: true });
+}
+
+const db = new Database(join(dataDir, "candidates.db"));
 
 // Create tables
 db.exec(`
