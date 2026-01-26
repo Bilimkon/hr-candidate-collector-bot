@@ -15,8 +15,10 @@ interface Candidate {
   education?: string;
   work_experience?: string;
   marital_status?: string;
+  family_voice_file_id?: string;
   russian_level?: string;
   english_level?: string;
+  intro_video_file_id?: string;
   reference_consent?: string;
   reference_contact?: string;
   work_duration?: string;
@@ -282,6 +284,34 @@ export default function AdminDashboard() {
                 <DetailItem label="Kutilayotgan maosh" value={selectedCandidate.expected_salary} />
                 <DetailItem label="Kurslar" value={selectedCandidate.courses} />
               </div>
+
+              {/* Voice message - Question 9: Family info */}
+              {selectedCandidate.family_voice_file_id && (
+                <div className="media-section">
+                  <h3>Oila haqida ovozli xabar</h3>
+                  <audio
+                    controls
+                    src={`${API_URL}/api/media/${selectedCandidate.family_voice_file_id}?token=${token}`}
+                    style={{ width: '100%' }}
+                  >
+                    Brauzeringiz audio elementini qo'llab-quvvatlamaydi.
+                  </audio>
+                </div>
+              )}
+
+              {/* Video note - Question 12: Self introduction */}
+              {selectedCandidate.intro_video_file_id && (
+                <div className="media-section">
+                  <h3>Video taqdimot</h3>
+                  <video
+                    controls
+                    src={`${API_URL}/api/media/${selectedCandidate.intro_video_file_id}?token=${token}`}
+                    style={{ width: '100%', maxWidth: '400px', borderRadius: '50%' }}
+                  >
+                    Brauzeringiz video elementini qo'llab-quvvatlamaydi.
+                  </video>
+                </div>
+              )}
             </>
           ) : (
             <div className="no-selection">

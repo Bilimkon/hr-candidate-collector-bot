@@ -497,6 +497,34 @@ textarea.input-field {
   color: var(--tg-theme-hint-color);
 }
 
+/* Media Section - Audio and Video Players */
+.media-section {
+  margin-top: 24px;
+  padding: 16px;
+  background: var(--tg-theme-secondary-bg-color);
+  border-radius: 12px;
+}
+
+.media-section h3 {
+  font-size: 14px;
+  color: var(--tg-theme-text-color);
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.media-section audio {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.media-section video {
+  display: block;
+  margin: 0 auto;
+  border-radius: 12px;
+  background: #000;
+}
+
 /* Responsive */
 @media (max-width: 900px) {
   .admin-content {
@@ -509,5 +537,9 @@ textarea.input-field {
 
   .detail-grid {
     grid-template-columns: 1fr;
+  }
+
+  .media-section video {
+    max-width: 100% !important;
   }
 }
