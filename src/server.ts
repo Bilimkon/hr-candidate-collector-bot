@@ -4,7 +4,7 @@ import api from "./api";
 import "./bot";
 
 // Start API server (Railway uses PORT, fallback to API_PORT or 3002)
-const PORT = process.env.PORT || process.env.API_PORT || 3002;
+const PORT = process.env.PORT || process.env.API_PORT || 3009;
 
 console.log(`🌐 API server ishga tushdi: http://localhost:${PORT}`);
 
